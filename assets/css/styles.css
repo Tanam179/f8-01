@@ -1,0 +1,256 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-size: 1.6rem;
+    font-family: 'Poppins';
+}
+
+a {
+    text-decoration: none;
+}
+
+.btn {
+    background: #0F1B4C;
+    width: 98px;
+    height: 50px;
+    display: inline-block;
+    text-align: center;
+    font-size: 1.4rem;
+    color: #fff;
+    font-weight: 500;
+    border-radius: 12px;
+    line-height: 50px;
+    -webkit-border-radius: 12px;
+    -moz-border-radius: 12px;
+    -ms-border-radius: 12px;
+    -o-border-radius: 12px;
+}
+
+.header {
+    background: #E6F0FF;
+    height: 100vh;
+    position: relative;
+    margin-bottom: 80px;
+}
+
+.container {
+    width: 1110px;
+    max-width: calc(100% - 48px);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    padding-top: 38px;
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    margin-left: 64px;
+    gap: 28px;
+}
+
+.navbar ul a {
+    font-size: 1.4rem;
+    color: #4F5361;
+    font-weight: 500;
+}
+
+.navbar .actions {
+    margin-left: auto;
+}
+
+.actions .actions-link {
+    color: #0F1B4C;
+    font-size: 1.4rem;
+    font-weight: 500;
+    margin-right: 18px;
+}
+
+.actions .btn {
+    height: 40px;
+    line-height: 40px;
+    border-radius: 8px;
+    -webkit-border-radius: 8px;
+    -moz-border-radius: 8px;
+    -ms-border-radius: 8px;
+    -o-border-radius: 8px;
+}
+
+.hero {
+    margin-top: 130px;
+}
+
+.hero .info {
+    width: 51%;
+}
+
+.hero .sub-title {
+    font-weight: 500;
+    color: #687690;
+    font-size: 1.8rem;
+    letter-spacing: 0.01em;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.hero .title {
+    font-size: 6.4rem;
+    font-weight: 600;
+    line-height: 76px;
+    color: #000336;
+    margin-bottom: 30px;
+}
+
+.hero .desc {
+    font-size: 1.8rem;
+    line-height: 32px;
+    color: #5A6473;
+    margin-bottom: 40px;
+    font-weight: 400;
+}
+
+.hero .btn {
+    width: 170px;
+    font-size: 13px;
+}
+
+.hero .hero-img {
+    position: absolute;
+    bottom: 0;
+    right: calc((100vw - 1110px) / 2 - 100px) ;
+}
+
+.clients {
+    padding: 43px 0;
+    margin-bottom: 40px;
+}
+
+.clients .logo {
+    filter: brightness(0%);
+    margin-bottom: 23px;
+}
+
+.clients .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 70px;
+}
+
+.clients .ratings {
+    text-align: right;
+}
+
+.clients .ratings img {
+    margin-bottom: 18px;
+}
+
+.clients p {
+    font-size: 1.6rem;
+    line-height: 20px;
+    font-weight: 500;
+    color: #7D8589;
+}
+
+.clients-list {
+    display: flex;
+    justify-content: space-between;
+}
+
+.guides {
+    padding: 80px 0;
+}
+
+.guides .container {
+    max-width: 685px;
+}
+
+.guides .sub-title {
+    text-align: center;
+    font-size: 3.5rem;
+    color: #000339;
+    font-weight: 600;
+    line-height: 1;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.guides .sub-title::before {
+    content: "";
+    position: absolute;
+    width: 40px;
+    height: 4px;
+    background: #000339;
+    border-radius: 12px;
+    -webkit-border-radius: 12px;
+    -moz-border-radius: 12px;
+    -ms-border-radius: 12px;
+    -o-border-radius: 12px;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    -webkit-transform: translateX(-50%);
+    -moz-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    -o-transform: translateX(-50%);
+}
+
+.guides .desc {
+    font-size: 1.6rem;
+    color: #5A6473;
+    line-height: 30px;
+    text-align: center;
+    font-weight: 400;
+    max-width: 450px;
+    margin: 0 auto 70px auto;
+}
+
+.guides-list {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 48px;
+}
+
+.guide-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.guide-item .icon {
+    margin-bottom: 26px;
+}
+
+.guide-item .title {
+    font-size: 2rem;
+    font-weight: 500;
+    color: #3B3C45;
+    line-height: 1.1;
+    margin-bottom: 9px;
+}
+
+.guide-item .link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #0689FF;
+}
+
+.guide-cta .btn {
+    display: block;
+    min-width: 170px;
+    margin: 0 auto;
+    font-size: 1.3rem;
+}
